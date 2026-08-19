@@ -29,6 +29,7 @@ for (let select of dropdown) {
 
   select.addEventListener("change", (evt) => {
     updateFlag(evt.target);
+    updateExchangeRate();
   })
 }
 
